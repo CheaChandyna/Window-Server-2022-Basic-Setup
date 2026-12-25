@@ -1,6 +1,14 @@
 # How to set up Active Directory Domain Services
 
-## Step 1: Set Static IP for Window Server
+## Step 1: Change Server Name
+1. Set Server Name:
+    - In **Server Manager** Click **Local Server**
+    - Click **Computer Name**, system properties should pop up
+    - Click **Change** -> **OK**
+    - Enter Server **Computer name**
+    - Click **Ok** and **Apply**
+    
+## Step 2: Set Static IP for Window Server
 1. Open Setting
     - Go to **Network & Internet** -> **Status** -> **Change adaptor option**
 2. Network Connection
@@ -21,7 +29,7 @@
     - Click **Ok** and done.
 ---
 
-## Step 2: Install Active Directory Domain Services
+## Step 3: Install Active Directory Domain Services
 1. Open Server Manager:
 2. Add Roles and Features:
     - Click **Manage** -> **Add Roles And Features**.
@@ -40,7 +48,7 @@
     - Wait a few minute for the installation to complete.
 ---
 
-## Step 3: Promote the Server to a Domain Controller
+## Step 4: Promote the Server to a Domain Controller
 1. Promote to Domain Controller:
     - Click on Flag icon in **Server Manager**.
     - Click the **Promote this server to a domain controller**.
@@ -66,7 +74,7 @@
     - Click **Install** and the Server will restart when installation is completed.
 ---
 
-## Step 4: Verify the AD DS Installation
+## Step 5: Verify the AD DS Installation
 1. Server Manager
     - Once the Sever is initallized you should see an option **AD DS** in the left menu.
 ---
